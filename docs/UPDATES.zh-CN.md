@@ -17,6 +17,8 @@
 
 ### Developer ID 与公证打包
 
+本机证书副本、钥匙串材料及发行存档的位置见[本地保存说明](LOCAL-ARCHIVE.zh-CN.md)。
+
 本机钥匙串需具备带私钥的有效 `Developer ID Application` 证书，并使用
 `xcrun notarytool store-credentials YouJustSay-notary` 交互配置公证凭据。
 凭据只保存于钥匙串，不写入仓库或发布包。

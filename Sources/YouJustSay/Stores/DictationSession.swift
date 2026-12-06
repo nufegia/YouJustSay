@@ -123,11 +123,26 @@ import Observation
         guard !preferences.modelKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
             error = "missingLLM"; onPresentation?(); return
         }
-        guard let snapshot = selectedText.capture() else {
-            error = "noSelectedText"; onPresentation?(); return
+        phase = .requesting
+        let token = generation
+        task = Task {
+            do {
+                guard let snapshot = try await selectedText.capture() else {
+                    if token == generation {
+                        phase = .ready
+                        error = "noSelectedText"; onPresentation?()
+                    }
+                    return
+                }
+                try Task.checkCancellation()
+                guard token == generation else { return }
+                selection = snapshot; original = snapshot.text
+                phase = .ready
+                polish(preferences); onPresentation?()
+            } catch {
+                if token == generation { handle(error); phase = .ready }
+            }
         }
-        selection = snapshot; original = snapshot.text
-        polish(preferences); onPresentation?()
     }
     func deliverOriginal(_ preferences: Preferences) { deliver(original, preferences: preferences, mode: .copy) }
     private func deliver(_ text: String, preferences: Preferences, mode: InsertionMode? = nil) {

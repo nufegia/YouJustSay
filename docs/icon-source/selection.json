@@ -1,28 +1,56 @@
 {
-  "status": "User approved standalone high-resolution originals for 1.0.8 release",
-  "processing": "No cropping, tracing, upscaling or redrawing. App and website receive byte-identical copies of the original generated PNGs. Platform/web apply the outer rounded-square mask only.",
+  "status": "Unified vector SVG master redraw replacing bitmap-generated Y icons",
+  "processing": "Hand-crafted cubic Bezier SVG masters (1024x1024 viewBox) with G1 tangent continuity. macOS AppIcon.icon compiles directly from transparent foreground SVGs for Light, Dark, and Tinted appearances; website PNGs (1024x1024) are rasterized directly from the matching full-background SVG masters.",
+  "palette": {
+    "light": {
+      "background": "#FAF8F4",
+      "main": "#18191B",
+      "accent": "#00C9E2"
+    },
+    "dark": {
+      "background": "#17181A",
+      "main": "#F6F4EE",
+      "accent": "#05D3EC"
+    },
+    "tinted": {
+      "main": "#FFFFFF",
+      "accent": "#FFFFFF (68% opacity)"
+    }
+  },
   "assets": [
     {
       "appearance": "light",
-      "original": "docs/icon-source/high-resolution-draft/VoiceYLight-original.png",
-      "app": "Resources/AppIcon.icon/Assets/VoiceYLight.png",
-      "website": "website/assets/app-icon.png",
+      "vector_master": "docs/icon-source/vector/VoiceYLight.svg",
+      "vector_square": "docs/icon-source/vector/app-icon.svg",
+      "app_vector": "Resources/AppIcon.icon/Assets/VoiceYLight.svg",
+      "app_png": "Resources/AppIcon.icon/Assets/VoiceYLight.png",
+      "website_png": "website/assets/app-icon.png",
       "pixels": [
-        1254,
-        1254
+        1024,
+        1024
       ],
-      "sha256": "9cc94729bc2e56e3b2d10de57b9a8f4bca7bdbdbcdfdb05161c90bfde6f11bc4"
+      "vector_sha256": "dde71da97aa45eeeb6ce2a73832475aa7490cda2c5d573d6e442dd7786890821",
+      "png_sha256": "d59b43216689bdf76bb9adee92131aeda252e8606951acf5389e0d19c6633f85"
     },
     {
       "appearance": "dark",
-      "original": "docs/icon-source/high-resolution-draft/VoiceYDark-original.png",
-      "app": "Resources/AppIcon.icon/Assets/VoiceYDark.png",
-      "website": "website/assets/app-icon-dark.png",
+      "vector_master": "docs/icon-source/vector/VoiceYDark.svg",
+      "vector_square": "docs/icon-source/vector/app-icon-dark.svg",
+      "app_vector": "Resources/AppIcon.icon/Assets/VoiceYDark.svg",
+      "app_png": "Resources/AppIcon.icon/Assets/VoiceYDark.png",
+      "website_png": "website/assets/app-icon-dark.png",
       "pixels": [
-        1254,
-        1254
+        1024,
+        1024
       ],
-      "sha256": "15d2cded60054e92ba31577d2916e9b74ef46e4db02efdc1ac2cb8878e7cf7e5"
+      "vector_sha256": "093bf43aa3ce7f1e2747d6ced5b177d6abd5218261b28714fd6182f5b338480a",
+      "png_sha256": "fe1e3680bdb5cdc92ce14f5306f66b64bbc44a3392d1ef063ca75e1a1f619fe4"
+    },
+    {
+      "appearance": "tinted",
+      "vector_master": "docs/icon-source/vector/VoiceYTinted.svg",
+      "app_vector": "Resources/AppIcon.icon/Assets/VoiceYTinted.svg",
+      "vector_sha256": "9ba299281efc9fe55d4027fae2fe47969679372e906411764f78929de972cc85"
     }
   ]
 }

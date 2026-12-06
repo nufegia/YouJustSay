@@ -3,3 +3,9 @@ dist/
 .DS_Store
 .swiftpm/
 *.xcuserstate
+
+# Local signing records; never commit credentials or machine-specific archives.
+.local/
+
+# Local promotional video sources and exports.
+media/

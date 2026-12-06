@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#087f78">
   <title>你就说 YouJustSay — 想说的，直接变成写好的。</title>
-  <meta name="description" content="1.0.13 新增 Google Gemini：一份 API Key，录音转文字与文本整理都能用。默认 Flash-Lite，支持与 OpenAI、豆包自由搭配。免费开源的 Mac 语音输入工具，自备 API 密钥，按量付费。">
+  <meta name="description" content="1.0.14 修复飞书等应用选中润色识别，全面升级矢量应用图标。支持 Google Gemini、OpenAI 与豆包，免费开源的 Mac 语音输入工具，自备 API 密钥，按量付费。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="你就说 — 想说的，直接变成写好的。">
   <meta property="og:description" content="新增 Google Gemini。录音转文字、文本整理共用一份 Key，默认轻量 Flash-Lite。免费开源的 Mac 语音输入工具，自备 API 密钥。">
   <meta property="og:url" content="https://nufegia.github.io/YouJustSay/">
-  <meta property="og:image" content="https://nufegia.github.io/YouJustSay/assets/app-icon.png?v=1.0.8">
+  <meta property="og:image" content="https://nufegia.github.io/YouJustSay/assets/app-icon.png?v=vector-1">
   <link rel="canonical" href="https://nufegia.github.io/YouJustSay/">
-  <link rel="icon" type="image/png" href="assets/app-icon.png?v=1.0.8">
+  <link rel="icon" type="image/png" href="assets/app-icon.png?v=vector-1">
   <link rel="stylesheet" href="styles.css?v=20261116-112">
   <script src="app.js?v=20261116-113-example" defer></script>
 </head>
@@ -27,7 +27,7 @@
     <symbol id="keyboard" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M7 15h10"/></symbol>
   </defs></svg>
   <header class="site-header wrap">
-    <a class="brand" href="./" aria-label="你就说首页"><img src="assets/app-icon.png?v=1.0.8" alt="" width="44" height="44"><span>你就说</span></a>
+    <a class="brand" href="./" aria-label="你就说首页"><img src="assets/app-icon.png?v=vector-1" alt="" width="44" height="44"><span>你就说</span></a>
     <nav aria-label="主导航">
       <a class="nav-detail" href="#why">为什么选它</a><a class="nav-detail" href="#start">开始使用</a>
       <a class="github-link" href="https://github.com/nufegia/YouJustSay">GitHub</a>
@@ -37,7 +37,7 @@
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <a class="release-pill" href="#new"><span>1.0.13</span> Gemini 来了，一份 Key 就够 <b aria-hidden="true">↗</b></a>
+        <a class="release-pill" href="#new"><span>1.0.14</span> 飞书选中润色修复 · 全新矢量图标 <b aria-hidden="true">↗</b></a>
         <h1 id="hero-title">想到哪儿，<br>说到哪儿。<br><span>表达，帮你理顺。</span></h1>
         <p class="lead">OpenAI、Gemini 或豆包，听你说。<br>整理用哪个模型，也由你决定。<br>按 Fn 说完，文字就到光标处。</p>
         <div class="hero-actions">
@@ -45,7 +45,7 @@
           <button class="button button-secondary" id="play-flow" type="button">看它怎么输入 <span aria-hidden="true">↗</span></button>
         </div>
         <p class="compatibility">macOS 14+ · Apple 芯片 · 自备 API 密钥</p>
-        <p class="release-trust">1.0.13 · 已完成 Apple Developer ID 签名与苹果公证</p>
+        <p class="release-trust">1.0.14 · 已完成 Apple Developer ID 签名与苹果公证</p>
       </div>
       <div class="voice-story" id="voice-story">
         <div class="spoken-line"><span class="story-label">你随口说</span><p>“周六想去海边，早上八点出发吧，哦不，九点，太早起不来。带上相机，还有那个充电宝。要是下雨就不去了，改在家看电影。”</p></div>
@@ -60,7 +60,7 @@
       </div>
     </section>
     <section class="new-release wrap" id="new" aria-labelledby="new-title">
-      <div class="release-intro"><p class="eyebrow">NEW IN 1.0.13</p><h2 id="new-title">Gemini 也来了。<br>从听你说，到帮你写。</h2><p>一份 Gemini API Key，连接录音转文字与文本整理。<br>默认轻量 Flash-Lite，也能与熟悉的服务自由搭配。</p><a href="https://github.com/nufegia/YouJustSay/releases/tag/v1.0.13">看看这次更新 <span aria-hidden="true">↗</span></a></div>
+      <div class="release-intro"><p class="eyebrow">NEW IN 1.0.14</p><h2 id="new-title">Gemini 也来了。<br>从听你说，到帮你写。</h2><p>一份 Gemini API Key，连接录音转文字与文本整理。<br>默认轻量 Flash-Lite，也能与熟悉的服务自由搭配。</p><a href="https://github.com/nufegia/YouJustSay/releases/tag/v1.0.14">看看这次更新 <span aria-hidden="true">↗</span></a></div>
       <div class="choice-flow" aria-label="服务搭配示意">
         <div class="choice-stage"><span class="choice-number">01</span><div><p class="choice-label">听你说 · 语音识别</p><h3>Gemini 录音转文字</h3><p>说完再识别，自动判断语言。<br>也可选择 OpenAI 或豆包语音。</p></div></div>
         <div class="choice-connector"><span aria-hidden="true">↓</span><span>停止录音后识别</span></div>
@@ -80,7 +80,7 @@
         <article class="habit-story">
           <h3>输入法不用换，<br>多一种表达方式。</h3>
           <p>熟悉的键盘输入照旧。想说话时，按 Fn 就好。</p>
-          <div class="input-equation" aria-label="原有输入法加上你就说，共用原有输入框"><div class="old-input"><span>五笔</span><span>RIME</span><span>拼音</span></div><b aria-hidden="true">＋</b><div class="voice-addition"><img src="assets/app-icon.png?v=1.0.8" width="42" height="42" alt=""><span>你就说</span></div></div>
+          <div class="input-equation" aria-label="原有输入法加上你就说，共用原有输入框"><div class="old-input"><span>五笔</span><span>RIME</span><span>拼音</span></div><b aria-hidden="true">＋</b><div class="voice-addition"><img src="assets/app-icon.png?v=vector-1" width="42" height="42" alt=""><span>你就说</span></div></div>
           <div class="shared-input">同一个输入框<span aria-hidden="true">│</span></div>
           <small>关系示意 · 支持自动粘贴、直接键入或仅复制</small>
         </article>

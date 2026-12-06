@@ -2,13 +2,13 @@
   "fill-specializations": [
     {
       "value": {
-        "solid": "srgb:0.9804,0.9725,0.9529,1"
+        "solid": "srgb:0.9804,0.9725,0.9569,1"
       }
     },
     {
       "appearance": "dark",
       "value": {
-        "solid": "srgb:0.1137,0.1176,0.1176,1"
+        "solid": "srgb:0.0902,0.0941,0.1020,1"
       }
     }
   ],
@@ -16,19 +16,23 @@
     {
       "layers": [
         {
-          "name": "Generated Y artwork",
+          "name": "Vector Y artwork",
           "glass": false,
           "image-name-specializations": [
             {
-              "value": "VoiceYLight.png"
+              "value": "VoiceYLight.svg"
             },
             {
               "appearance": "dark",
-              "value": "VoiceYDark.png"
+              "value": "VoiceYDark.svg"
+            },
+            {
+              "appearance": "tinted",
+              "value": "VoiceYTinted.svg"
             }
           ],
           "position": {
-            "scale": 0.8,
+            "scale": 0.86,
             "translation-in-points": [
               0,
               0
@@ -45,7 +49,7 @@
         "value": 0
       },
       "specular": false,
-      "name": "Approved Y"
+      "name": "Vector Y"
     }
   ],
   "supported-platforms": {
