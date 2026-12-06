@@ -9,7 +9,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="你就说 — 想说的，直接变成写好的。">
-  <meta property="og:description" content="新增 Google Gemini。录音转文字、文本整理共用一份 Key，默认轻量 Flash-Lite。免费开源的 Mac 语音输入工具，自备 API 密钥。">
+  <meta property="og:description" content="1.0.14 修复飞书等应用选中润色兼容并无损保护剪贴板，全面升级纯矢量图标。免费开源的 Mac 语音输入工具，自备 API 密钥。">
   <meta property="og:url" content="https://nufegia.github.io/YouJustSay/">
   <meta property="og:image" content="https://nufegia.github.io/YouJustSay/assets/app-icon.png?v=vector-1">
   <link rel="canonical" href="https://nufegia.github.io/YouJustSay/">
@@ -60,14 +60,14 @@
       </div>
     </section>
     <section class="new-release wrap" id="new" aria-labelledby="new-title">
-      <div class="release-intro"><p class="eyebrow">NEW IN 1.0.14</p><h2 id="new-title">Gemini 也来了。<br>从听你说，到帮你写。</h2><p>一份 Gemini API Key，连接录音转文字与文本整理。<br>默认轻量 Flash-Lite，也能与熟悉的服务自由搭配。</p><a href="https://github.com/nufegia/YouJustSay/releases/tag/v1.0.14">看看这次更新 <span aria-hidden="true">↗</span></a></div>
-      <div class="choice-flow" aria-label="服务搭配示意">
-        <div class="choice-stage"><span class="choice-number">01</span><div><p class="choice-label">听你说 · 语音识别</p><h3>Gemini 录音转文字</h3><p>说完再识别，自动判断语言。<br>也可选择 OpenAI 或豆包语音。</p></div></div>
-        <div class="choice-connector"><span aria-hidden="true">↓</span><span>停止录音后识别</span></div>
-        <div class="choice-stage"><span class="choice-number">02</span><div><p class="choice-label">帮你写 · 文字整理</p><h3>Flash-Lite，轻量整理</h3><p>Gemini 默认使用 3.5 Flash-Lite。<br>也可选择其他 Gemini 模型、OpenAI、火山方舟或自定义服务。</p></div></div>
-        <p class="choice-footnote">搭配示意 · Gemini 识别 + Flash-Lite 整理，也能跨服务混搭</p>
+      <div class="release-intro"><p class="eyebrow">NEW IN 1.0.14</p><h2 id="new-title">飞书也能选中润色，<br>图标也焕然一新。</h2><p>补齐飞书等 Chromium 编辑器选区兼容，完整保护原有剪贴板。<br>同步重绘纯矢量应用图标，适配 macOS 浅色、深色与着色外观。</p><a href="https://github.com/nufegia/YouJustSay/releases/tag/v1.0.14">看看这次更新 <span aria-hidden="true">↗</span></a></div>
+      <div class="choice-flow" aria-label="1.0.14 核心更新">
+        <div class="choice-stage"><span class="choice-number">01</span><div><p class="choice-label">选中润色 · 全应用兼容</p><h3>飞书与富文本编辑器可用</h3><p>优先读取辅助功能并自动唤醒 Chromium 选区；<br>未暴露选区时临时复制兜底，并无损还原原剪贴板。</p></div></div>
+        <div class="choice-connector"><span aria-hidden="true">↓</span><span>文本 / 图片 / 文件全格式保护</span></div>
+        <div class="choice-stage"><span class="choice-number">02</span><div><p class="choice-label">视觉升级 · 纯矢量图标</p><h3>Light / Dark / Tinted 三套外观</h3><p>统一 1024×1024 SVG 几何路径重绘，线条更平滑，<br>消除边缘色差，同步更新官网图标资源。</p></div></div>
+        <p class="choice-footnote">同时内置 OpenAI、Google Gemini、豆包语音与火山方舟，识别与整理自由搭配</p>
       </div>
-      <div class="release-details"><div><strong>一份 Gemini Key，两处共用</strong><span>填一次，即可用于识别与整理。</span></div><div><strong>轻量优先，模型随你</strong><span>默认 Flash-Lite，也可选更强模型。</span></div><div><strong>熟悉的使用习惯</strong><span>旧版升级保留原有服务选择。</span></div></div>
+      <div class="release-details"><div><strong>原有剪贴板不丢失</strong><span>文本、图片、文件引用全格式备份与还原。</span></div><div><strong>更多编辑器即选即用</strong><span>原生输入框、飞书聊天/文档与浏览器均兼容。</span></div><div><strong>一套矢量，三套外观</strong><span>无缝适配 macOS 浅色、深色与着色模式。</span></div></div>
     </section>
     <section class="benefits wrap" aria-label="核心优势">
       <div><svg class="benefit-icon"><use href="#heart"/></svg><div><h2>免费开源</h2><p>代码公开，自由使用。</p></div></div>
@@ -132,13 +132,11 @@
     <section class="faq wrap section" aria-labelledby="faq-title">
       <h2 id="faq-title">你可能还想知道</h2>
       <div class="faq-list">
-        <details><summary>真的免费吗？</summary><p>你就说采用 MIT 开源许可证，应用免费，没有应用订阅费。语音识别和文字整理使用你自己的 API 密钥，所选服务商会按使用量计费；免费应用不代表 API 免费。</p></details>
-        <details><summary>需要配置什么？</summary><p>需要一台运行 macOS 14 或更新系统的 Apple 芯片 Mac，以及所选 OpenAI、Gemini 或豆包语音服务的 API 密钥。文字整理可独立选择 OpenAI、Gemini、方舟或自定义兼容服务。Gemini 识别和整理共用一份 Key；OpenAI 两项独立配置。不使用聊天产品的订阅登录。无需注册你就说账号。</p></details>
-        <details><summary>Gemini 可以选哪些整理模型？</summary><p>默认使用轻量的 Gemini 3.5 Flash-Lite，另有 3.8 Flash、4 Hydrogen、4 Argon、4 Carbon，也支持自定义模型 ID。想减少整理等待，可以先试 Flash-Lite；实际耗时取决于网络、文本长度与服务响应。已有用户升级后保留原来的模型选择。</p></details>
-        <details><summary>会边说边显示文字吗？</summary><p>当前版本在停止录音后识别，再按需整理并输入。不提供实时识别，也不计划加入边说边显示文字。</p></details>
-        <details><summary>已经写好的文字，也能整理吗？</summary><p>可以。在可编辑文本框中选中文字，按 Fn + 空格，使用配置的整理服务和风格整理。即使关闭录音自动整理，这个快捷键仍然可用。可在「按键交互」中修改快捷键；自动粘贴或模拟键入会替换选区，仅复制则保留原文。请保持输入框和选区不变；目标应用需要支持辅助功能读取选区。</p></details>
-        <details><summary>语音和文字会发到哪里？</summary><p>音频发送至配置的语音识别服务；开启录音整理时，识别文本会发送至所选整理服务；使用「整理选中文本」时，选中文字会发送至同一整理服务。密钥保存在本机钥匙串，应用不保存文字历史，临时录音正常结束后删除。这是云端识别工具，并非离线识别。</p></details>
-        <details><summary>安装后能直接打开吗？</summary><p>从 1.0.7 起，应用已使用 Apple 颁发的 Developer ID 证书签名，并通过苹果公证。下载 DMG，拖入「应用程序」后即可正常打开，首次运行仍需确认打开并授权麦克风和辅助功能。公证是苹果的安全检查，不代表上架 Mac App Store。详细步骤见<a href="https://github.com/nufegia/YouJustSay/blob/main/docs/INSTALL.zh-CN.md">安装指南</a>。</p></details>
+        <details><summary>真的免费吗？需要配置什么？</summary><p>你就说采用 MIT 开源协议，应用完全免费、无需注册账号。只需一台 macOS 14+ 的 Apple 芯片 Mac，以及自备的 OpenAI、Google Gemini 或豆包 API 密钥；服务费用由所选服务商按用量收取（Gemini 识别与整理共用一份 Key）。</p></details>
+        <details><summary>已经写好的文字，也能整理吗？支持飞书吗？</summary><p>可以。选中文字后按 Fn + 空格即可整理，即使关闭录音自动整理也可用。1.0.14 起优先通过辅助功能读取并自动激活 Chromium 选区，在飞书等自研编辑器中会自动通过无损临时复制兜底，完整保留你原有的剪贴板内容（含文字、图片与文件）。</p></details>
+        <details><summary>会边说边显示文字吗？</summary><p>不会。应用在停止录音后统一转写并按需整理，以换取更高的断句和润色准确度，暂不计划加入实时流式上屏。</p></details>
+        <details><summary>语音和文字会发到哪里？</summary><p>音频和待整理文本仅发往你配置的云端服务商，不经过第三方中转。API 密钥保存在本机钥匙串，应用不留存文字历史，临时录音结束后即删除。</p></details>
+        <details><summary>安装后能直接打开吗？</summary><p>应用已使用 Apple Developer ID 签名并通过苹果公证。下载 DMG 拖入「应用程序」即可正常打开，首次运行按提示授权麦克风和辅助功能。详细步骤见<a href="https://github.com/nufegia/YouJustSay/blob/main/docs/INSTALL.zh-CN.md">安装指南</a>。</p></details>
       </div>
     </section>
     <section class="closing" aria-labelledby="closing-title"><div class="wrap"><h2 id="closing-title">下一句话，试着说出来。</h2><a class="button button-white" href="https://github.com/nufegia/YouJustSay/releases/latest">下载 Mac 版<svg class="icon"><use href="#arrow"/></svg></a><p>macOS 14+ · Apple 芯片 · 自备 API 密钥</p></div></section>
